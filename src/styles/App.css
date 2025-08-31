@@ -1,0 +1,20 @@
+.app {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  background: #343541;
+}
+
+.app.dark {
+  background: #343541;
+}
+
+.app.light {
+  background: #ffffff;
+}
+
+/* Performance optimizations */
+.app {
+  will-change: transform;
+  contain: layout style paint;
+}
