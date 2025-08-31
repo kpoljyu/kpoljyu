@@ -1,0 +1,39 @@
+{
+  "name": "chatgpt-clone",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "analyze": "vite-bundle-analyzer"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kpoljyu/kpoljyu.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kpoljyu/kpoljyu/issues"
+  },
+  "homepage": "https://github.com/kpoljyu/kpoljyu#readme",
+  "description": "Professional ChatGPT clone with performance optimizations",
+  "type": "module",
+  "dependencies": {
+    "lucide-react": "^0.263.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.24",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "terser": "^5.43.1",
+    "typescript": "^5.9.2",
+    "vite": "^4.5.14",
+    "vite-bundle-analyzer": "^0.7.0"
+  }
+}
